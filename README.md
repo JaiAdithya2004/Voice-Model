@@ -1,4 +1,4 @@
-# indic-asr-lab
+# Voice Model
 
 Fine-tuning `openai/whisper-small` for Hindi speech-to-text.
 
