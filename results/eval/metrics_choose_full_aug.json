@@ -1,0 +1,28 @@
+{
+  "mode": "choose",
+  "snr_db": 10,
+  "results": {
+    "full_aug | fleurs_val": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 4.8,
+      "wer_raw": 30.71,
+      "cer_raw": 12.02,
+      "wer_hindi": 29.22,
+      "cer_hindi": 11.82,
+      "wer_whisper": 18.22,
+      "cer_whisper": 9.75
+    },
+    "full_aug | fleurs_val_noisy": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 4.9,
+      "wer_raw": 40.88,
+      "cer_raw": 18.32,
+      "wer_hindi": 39.52,
+      "cer_hindi": 18.13,
+      "wer_whisper": 27.79,
+      "cer_whisper": 15.42
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "openai/whisper-small",
+  "quick_run": false,
+  "seed": 42,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "results": {
+    "fleurs_val | greedy": {
+      "clips": 239, "audio_min": 42.8, "over_30s": 0, "run_min": 1.7,
+      "wer_raw": 85.44, "cer_raw": 48.2, "wer_hindi": 82.66, "cer_hindi": 47.33, "wer_whisper": 60.09, "cer_whisper": 42.99
+    },
+    "fleurs_test | greedy": {
+      "clips": 418, "audio_min": 80.5, "over_30s": 1, "run_min": 2.9,
+      "wer_raw": 83.58, "cer_raw": 48.33, "wer_hindi": 80.85, "cer_hindi": 47.21, "wer_whisper": 59.7, "cer_whisper": 41.48
+    },
+    "fleurs_val | fallback": {
+      "clips": 239, "audio_min": 42.8, "over_30s": 0, "run_min": 7.1,
+      "wer_raw": 65.51, "cer_raw": 33.7, "wer_hindi": 63.17, "cer_hindi": 32.98, "wer_whisper": 45.47, "cer_whisper": 28.31
+    },
+    "fleurs_test | fallback": {
+      "clips": 418, "audio_min": 80.5, "over_30s": 1, "run_min": 13.3,
+      "wer_raw": 69.83, "cer_raw": 38.33, "wer_hindi": 67.4, "cer_hindi": 37.37, "wer_whisper": 49.93, "cer_whisper": 32.51
+    },
+    "lahaja_test | fallback": {
+      "clips": 6152, "audio_min": 739.1, "over_30s": 0, "run_min": 210.9,
+      "wer_raw": 82.18, "cer_raw": 55.09, "wer_hindi": 80.96, "cer_hindi": 54.15, "wer_whisper": 65.19, "cer_whisper": 48.65
+    }
+  }
+}

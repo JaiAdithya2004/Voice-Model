@@ -1,0 +1,23 @@
+# secrets
+.env
+*.token
+
+# data, audio and model weights
+data/
+checkpoints/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.bin
+*.safetensors
+
+# prediction dumps
+results/**/finetuned_*.csv
+
+# working notes and the submission document (shared as a separate link)
+docs/
+VIDEO_SCRIPT.md
+
+__pycache__/
+.ipynb_checkpoints/

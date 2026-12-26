@@ -1,0 +1,27 @@
+{
+  "mode": "final",
+  "results": {
+    "full_aug | fleurs_test": {
+      "clips": 418,
+      "runaway_clips": 0,
+      "run_min": 10.2,
+      "wer_raw": 29.79,
+      "cer_raw": 11.81,
+      "wer_hindi": 28.68,
+      "cer_hindi": 11.58,
+      "wer_whisper": 17.88,
+      "cer_whisper": 9.43
+    },
+    "full_aug | lahaja_test": {
+      "clips": 6152,
+      "runaway_clips": 0,
+      "run_min": 112.9,
+      "wer_raw": 25.11,
+      "cer_raw": 9.87,
+      "wer_hindi": 24.2,
+      "cer_hindi": 9.39,
+      "wer_whisper": 14.85,
+      "cer_whisper": 7.55
+    }
+  }
+}

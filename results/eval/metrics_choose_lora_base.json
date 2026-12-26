@@ -1,0 +1,50 @@
+{
+  "mode": "choose",
+  "snr_db": 10,
+  "results": {
+    "lora | fleurs_val": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 4.9,
+      "wer_raw": 32.09,
+      "cer_raw": 12.36,
+      "wer_hindi": 30.62,
+      "cer_hindi": 12.15,
+      "wer_whisper": 18.56,
+      "cer_whisper": 9.99
+    },
+    "lora | fleurs_val_noisy": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 4.9,
+      "wer_raw": 46.15,
+      "cer_raw": 20.84,
+      "wer_hindi": 44.84,
+      "cer_hindi": 20.64,
+      "wer_whisper": 31.72,
+      "cer_whisper": 17.53
+    },
+    "base | fleurs_val": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 6.7,
+      "wer_raw": 65.51,
+      "cer_raw": 33.7,
+      "wer_hindi": 63.17,
+      "cer_hindi": 32.98,
+      "wer_whisper": 45.47,
+      "cer_whisper": 28.31
+    },
+    "base | fleurs_val_noisy": {
+      "clips": 239,
+      "runaway_clips": 0,
+      "run_min": 8.0,
+      "wer_raw": 78.75,
+      "cer_raw": 46.89,
+      "wer_hindi": 78.05,
+      "cer_hindi": 46.21,
+      "wer_whisper": 60.91,
+      "cer_whisper": 40.34
+    }
+  }
+}

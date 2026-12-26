@@ -1,0 +1,42 @@
+{
+  "run": "full",
+  "method": "full",
+  "augment": false,
+  "steps": 4000,
+  "batch_size": 16,
+  "learning_rate": 1e-05,
+  "train_minutes": 197.3,
+  "trainable_weights": 241734912,
+  "data": {
+    "files": [
+      "hindi/train-00000-of-00082.parquet",
+      "hindi/train-00016-of-00082.parquet",
+      "hindi/train-00032-of-00082.parquet",
+      "hindi/train-00048-of-00082.parquet",
+      "hindi/train-00064-of-00082.parquet",
+      "hindi/train-00081-of-00082.parquet"
+    ],
+    "kept_clips": 29513,
+    "hours": 58.51,
+    "speakers": 1536,
+    "removed": {
+      "duration": 1479,
+      "empty": 0,
+      "speaker": 0,
+      "sentence": 1579,
+      "too_many_tokens": 1
+    }
+  },
+  "best_greedy_val": 27.68,
+  "results": {
+    "fleurs_val": {
+      "clips": 239,
+      "wer_raw": 29.66,
+      "cer_raw": 11.35,
+      "wer_hindi": 28.2,
+      "cer_hindi": 11.15,
+      "wer_whisper": 17.38,
+      "cer_whisper": 9.31
+    }
+  }
+}
